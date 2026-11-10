@@ -1,0 +1,15 @@
+{
+  "run_id": "experiment-20261110T200744Z",
+  "yaml": "/src/single-hcs-iodine-100s/experiment.yaml",
+  "start_flags": "-R",
+  "full_pcap": true,
+  "aborted": false,
+  "cleanup": [],
+  "trials": [
+    {
+      "trial": 1,
+      "instance": "aws-1",
+      "success": true
+    }
+  ]
+}

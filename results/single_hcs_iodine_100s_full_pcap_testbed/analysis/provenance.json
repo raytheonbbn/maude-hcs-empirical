@@ -1,0 +1,1587 @@
+{
+  "spec": {
+    "name": "SingleHCSIodine100s",
+    "yaml": "/src/single-hcs-iodine-100s/experiment.yaml",
+    "yaml_sha256": "ae9c4a1862fcd02f59ff22d113c6db9280e6fc4fb9466b3ebc8bcebdcbae5235",
+    "source_yaml": "/Users/dcirimel/pwnd2/maude-hcs-empirical/results/single_hcs_experiments/single_hcs_iodine/config.yaml",
+    "source_yaml_sha256": "d8bcb5d697f2811b0df99a90ba4cc101553cca439e0606d3ea70683ed14be7c1",
+    "n_samples": 1,
+    "start_flags": "-R",
+    "window_sizes": [
+      100
+    ],
+    "feats": [
+      "dnsQueryRate",
+      "dnsQuerySize",
+      "dnsRespSize",
+      "tcpUpRate",
+      "tcpDownRate",
+      "tcpUpToDownRate",
+      "tcpOutPktRate",
+      "tcpInPktRate",
+      "tcpOutToInPktRate",
+      "tcpPktSizeStdDev",
+      "tcpPktSize",
+      "tcpPktInterarrival",
+      "tcpDirectionChange",
+      "tcpActiveFlow",
+      "tcpNewCnx"
+    ],
+    "vantages": [
+      "ixpN",
+      "srvN",
+      "minN",
+      "masN",
+      "dnsN",
+      "cl[1]"
+    ],
+    "vantage_networks": {
+      "ixpN": null,
+      "srvN": "server_net",
+      "minN": "minio_net",
+      "masN": "mastodon_net",
+      "dnsN": "dns_net",
+      "cl[1]": "client_net_iodine"
+    },
+    "method": "p-value",
+    "alpha": 0.05,
+    "delta": 0.05,
+    "assets": {
+      "testbed/src/static/tc_profiles/single_hcs_iodine_100s_excellent.yaml": "a320f6c31da069825a6a1f48a400796e0d8a76270adf13f7fc0b81726881ec4a",
+      "testbed/src/static/tc_profiles/single_hcs_iodine_100s_good.yaml": "f25f838a6d0d2c38502cf760f14d89f9d99a0b2167a548c6e89c8324baae782e",
+      "testbed/src/static/tc_profiles/single_hcs_iodine_100s_none.yaml": "115d8d5a9359e22f7e51fe297545e6f177b62aeee7109d52e594838cd966d9b3",
+      "testbed/src/static/irc_input/single_hcs_iodine_100s_irc_casualchat.json": "3ddf150ede9b9167666cdabd92a67d40078d03fd3eaa1512b0392e4ef71fc4f8"
+    },
+    "asset_sources": {
+      "testbed/src/static/tc_profiles/single_hcs_iodine_100s_excellent.yaml": {
+        "path": "/Users/dcirimel/pwnd2/maude-hcs-empirical/results/single_hcs_experiments/single_hcs_iodine/tc_user_models/excellent.yaml",
+        "sha256": "a320f6c31da069825a6a1f48a400796e0d8a76270adf13f7fc0b81726881ec4a"
+      },
+      "testbed/src/static/tc_profiles/single_hcs_iodine_100s_good.yaml": {
+        "path": "/Users/dcirimel/pwnd2/maude-hcs-empirical/results/single_hcs_experiments/single_hcs_iodine/tc_user_models/good.yaml",
+        "sha256": "f25f838a6d0d2c38502cf760f14d89f9d99a0b2167a548c6e89c8324baae782e"
+      },
+      "testbed/src/static/tc_profiles/single_hcs_iodine_100s_none.yaml": {
+        "path": "/Users/dcirimel/pwnd2/maude-hcs-empirical/results/single_hcs_experiments/single_hcs_iodine/tc_user_models/none.yaml",
+        "sha256": "115d8d5a9359e22f7e51fe297545e6f177b62aeee7109d52e594838cd966d9b3"
+      },
+      "testbed/src/static/irc_input/single_hcs_iodine_100s_irc_casualchat.json": {
+        "path": "/Users/dcirimel/pwnd2/maude-hcs-empirical/results/single_hcs_experiments/single_hcs_iodine/irc_user_models/irc_casualchat.json",
+        "sha256": "3ddf150ede9b9167666cdabd92a67d40078d03fd3eaa1512b0392e4ef71fc4f8"
+      }
+    },
+    "preparation_overrides": {
+      "env": "single_hcs_iodine_100s",
+      "conversation_duration": 100,
+      "max_start_delay": 120,
+      "analysis_window_size": 100,
+      "confidentiality": true
+    },
+    "supplementary_service_networks": {
+      "minio_net": {
+        "network": "minio",
+        "params": {
+          "upstream": {
+            "latency": 0,
+            "loss_profile": "single_hcs_iodine_100s_none"
+          },
+          "downstream": {
+            "latency": 0,
+            "loss_profile": "single_hcs_iodine_100s_none"
+          }
+        }
+      },
+      "mastodon_net": {
+        "network": "mastodon",
+        "params": {
+          "upstream": {
+            "latency": 5,
+            "loss_profile": "single_hcs_iodine_100s_good"
+          },
+          "downstream": {
+            "latency": 5,
+            "loss_profile": "single_hcs_iodine_100s_good"
+          }
+        }
+      }
+    },
+    "analysis_mode": "HCS-only, unpaired feature extraction"
+  },
+  "control": null,
+  "test": {
+    "run": "/Users/dcirimel/pwnd2/maude-hcs-exp/orchestrator-results/experiment-20261110T200744Z",
+    "start_flags": "-R",
+    "configuration": {
+      "env": "single_hcs_iodine_100s",
+      "conversation_duration": 100,
+      "max_start_delay": 120,
+      "one_way_availability": 30,
+      "analysis_window_size": 100,
+      "network": {
+        "server_net": {
+          "network": "server",
+          "params": {
+            "upstream": {
+              "latency": 10,
+              "loss_profile": "single_hcs_iodine_100s_excellent"
+            },
+            "downstream": {
+              "latency": 10,
+              "loss_profile": "single_hcs_iodine_100s_excellent"
+            }
+          }
+        },
+        "dns_net": {
+          "network": "dns",
+          "params": {
+            "upstream": {
+              "latency": 20,
+              "loss_profile": "single_hcs_iodine_100s_good"
+            },
+            "downstream": {
+              "latency": 20,
+              "loss_profile": "single_hcs_iodine_100s_good"
+            }
+          }
+        },
+        "client_net_iodine": {
+          "nat": false,
+          "network": "client",
+          "params": {
+            "upstream": {
+              "latency": 10,
+              "loss_profile": "single_hcs_iodine_100s_none"
+            },
+            "downstream": {
+              "latency": 10,
+              "loss_profile": "single_hcs_iodine_100s_none"
+            }
+          }
+        },
+        "minio_net": {
+          "network": "minio",
+          "params": {
+            "upstream": {
+              "latency": 0,
+              "loss_profile": "single_hcs_iodine_100s_none"
+            },
+            "downstream": {
+              "latency": 0,
+              "loss_profile": "single_hcs_iodine_100s_none"
+            }
+          }
+        },
+        "mastodon_net": {
+          "network": "mastodon",
+          "params": {
+            "upstream": {
+              "latency": 5,
+              "loss_profile": "single_hcs_iodine_100s_good"
+            },
+            "downstream": {
+              "latency": 5,
+              "loss_profile": "single_hcs_iodine_100s_good"
+            }
+          }
+        }
+      },
+      "nodes": {
+        "node_type_iodine": {
+          "channel_config": [
+            {
+              "direction": "bidirectional",
+              "channel": "iodine",
+              "vars": {
+                "client": {
+                  "max_response_size": 202,
+                  "max_query_length": 102
+                }
+              }
+            }
+          ],
+          "client_per_network": {
+            "client_net_iodine": {
+              "quantity": 2,
+              "profiles": {
+                "single_hcs_iodine_100s_irc_casualchat": 1
+              }
+            }
+          }
+        }
+      },
+      "confidentiality": true
+    },
+    "trials": [
+      {
+        "archive": "/Users/dcirimel/pwnd2/maude-hcs-exp/orchestrator-results/experiment-20261110T200744Z/trial-001/collection/testbed/src/collection/single_hcs_iodine_100s_20261110_202014.zip",
+        "start_epoch": 1794341466.1877947,
+        "timing_source": "capture_metadata",
+        "observations": {
+          "ixpN": {
+            "network": null,
+            "interface": "eth0",
+            "captures": [
+              "single_hcs_iodine_100s_20261110_202014/pcaps/20261110_201105_ixp-router_eth0_trimmed.pcap"
+            ],
+            "capture_network": "router_net"
+          },
+          "srvN": {
+            "network": "server_net",
+            "interface": "eth1",
+            "captures": [
+              "single_hcs_iodine_100s_20261110_202014/pcaps/20261110_201105_router_server_net_eth1_trimmed.pcap"
+            ],
+            "capture_network": "server_net"
+          },
+          "minN": {
+            "network": "minio_net",
+            "interface": "eth0",
+            "captures": [
+              "single_hcs_iodine_100s_20261110_202014/pcaps/20261110_201105_router_minio_net_eth0_trimmed.pcap"
+            ],
+            "capture_network": "minio_net"
+          },
+          "masN": {
+            "network": "mastodon_net",
+            "interface": "eth1",
+            "captures": [
+              "single_hcs_iodine_100s_20261110_202014/pcaps/20261110_201105_router_mastodon_net_eth1_trimmed.pcap"
+            ],
+            "capture_network": "mastodon_net"
+          },
+          "dnsN": {
+            "network": "dns_net",
+            "interface": "eth0",
+            "captures": [
+              "single_hcs_iodine_100s_20261110_202014/pcaps/20261110_201105_router_dns_net_eth0_trimmed.pcap"
+            ],
+            "capture_network": "dns_net"
+          },
+          "cl[1]": {
+            "network": "client_net_iodine",
+            "interface": "eth0",
+            "captures": [
+              "single_hcs_iodine_100s_20261110_202014/pcaps/20261110_201105_router_client_net_iodine_eth0_trimmed.pcap"
+            ],
+            "capture_network": "client_net_iodine"
+          }
+        },
+        "bins": {
+          "ixpN": [
+            {
+              "start": 0,
+              "end": 10,
+              "features": {
+                "dnsQueryRate": 9.0,
+                "dnsQuerySize": 114.4,
+                "dnsRespSize": 123.03370786516854,
+                "tcpUpRate": 105.4,
+                "tcpDownRate": 105.4,
+                "tcpUpToDownRate": 1.0,
+                "tcpOutPktRate": 1.6,
+                "tcpInPktRate": 1.6,
+                "tcpOutToInPktRate": 1.0,
+                "tcpPktSizeStdDev": 7.622950544244663,
+                "tcpPktSize": 65.875,
+                "tcpPktInterarrival": 0.43073733647664386,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 4.0,
+                "tcpNewCnx": 2.0
+              }
+            },
+            {
+              "start": 10,
+              "end": 20,
+              "features": {
+                "dnsQueryRate": 29.4,
+                "dnsQuerySize": 139.93197278911563,
+                "dnsRespSize": 229.01384083044982,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 20,
+              "end": 30,
+              "features": {
+                "dnsQueryRate": 22.4,
+                "dnsQuerySize": 114.875,
+                "dnsRespSize": 205.31739130434784,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 30,
+              "end": 40,
+              "features": {
+                "dnsQueryRate": 3.6,
+                "dnsQuerySize": 69.0,
+                "dnsRespSize": 70.94285714285714,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 40,
+              "end": 50,
+              "features": {
+                "dnsQueryRate": 3.4,
+                "dnsQuerySize": 69.0,
+                "dnsRespSize": 72.05714285714286,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 50,
+              "end": 60,
+              "features": {
+                "dnsQueryRate": 3.6,
+                "dnsQuerySize": 69.0,
+                "dnsRespSize": 71.5,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 60,
+              "end": 70,
+              "features": {
+                "dnsQueryRate": 3.6,
+                "dnsQuerySize": 69.0,
+                "dnsRespSize": 71.5,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 70,
+              "end": 80,
+              "features": {
+                "dnsQueryRate": 3.6,
+                "dnsQuerySize": 69.0,
+                "dnsRespSize": 71.5,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 80,
+              "end": 90,
+              "features": {
+                "dnsQueryRate": 5.0,
+                "dnsQuerySize": 81.96,
+                "dnsRespSize": 94.46,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 90,
+              "end": 100,
+              "features": {
+                "dnsQueryRate": 3.6,
+                "dnsQuerySize": 69.0,
+                "dnsRespSize": 71.5,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            }
+          ],
+          "srvN": [
+            {
+              "start": 0,
+              "end": 10,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 42.6,
+                "tcpDownRate": 62.8,
+                "tcpUpToDownRate": 0.678343949044586,
+                "tcpOutPktRate": 0.6,
+                "tcpInPktRate": 1.0,
+                "tcpOutToInPktRate": 0.6,
+                "tcpPktSizeStdDev": 7.622950544244663,
+                "tcpPktSize": 65.875,
+                "tcpPktInterarrival": 0.7178899976942275,
+                "tcpDirectionChange": 8.0,
+                "tcpActiveFlow": 4.0,
+                "tcpNewCnx": 2.0
+              }
+            },
+            {
+              "start": 10,
+              "end": 20,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 20,
+              "end": 30,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 30,
+              "end": 40,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 40,
+              "end": 50,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 50,
+              "end": 60,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 60,
+              "end": 70,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 70,
+              "end": 80,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 80,
+              "end": 90,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 90,
+              "end": 100,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            }
+          ],
+          "minN": [
+            {
+              "start": 0,
+              "end": 10,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 10,
+              "end": 20,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 20,
+              "end": 30,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 30,
+              "end": 40,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 40,
+              "end": 50,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 50,
+              "end": 60,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 60,
+              "end": 70,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 70,
+              "end": 80,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 80,
+              "end": 90,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 90,
+              "end": 100,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            }
+          ],
+          "masN": [
+            {
+              "start": 0,
+              "end": 10,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 10,
+              "end": 20,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 20,
+              "end": 30,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 30,
+              "end": 40,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 40,
+              "end": 50,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 50,
+              "end": 60,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 60,
+              "end": 70,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 70,
+              "end": 80,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 80,
+              "end": 90,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 90,
+              "end": 100,
+              "features": {
+                "dnsQueryRate": 0.0,
+                "dnsQuerySize": 0.0,
+                "dnsRespSize": 0.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            }
+          ],
+          "dnsN": [
+            {
+              "start": 0,
+              "end": 10,
+              "features": {
+                "dnsQueryRate": 4.5,
+                "dnsQuerySize": 106.57777777777778,
+                "dnsRespSize": 103.43181818181819,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 10,
+              "end": 20,
+              "features": {
+                "dnsQueryRate": 14.7,
+                "dnsQuerySize": 131.93197278911563,
+                "dnsRespSize": 209.1793103448276,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 20,
+              "end": 30,
+              "features": {
+                "dnsQueryRate": 11.2,
+                "dnsQuerySize": 106.875,
+                "dnsRespSize": 185.81739130434784,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 30,
+              "end": 40,
+              "features": {
+                "dnsQueryRate": 1.8,
+                "dnsQuerySize": 61.0,
+                "dnsRespSize": 52.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 40,
+              "end": 50,
+              "features": {
+                "dnsQueryRate": 1.7,
+                "dnsQuerySize": 61.0,
+                "dnsRespSize": 52.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 50,
+              "end": 60,
+              "features": {
+                "dnsQueryRate": 1.8,
+                "dnsQuerySize": 61.0,
+                "dnsRespSize": 52.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 60,
+              "end": 70,
+              "features": {
+                "dnsQueryRate": 1.8,
+                "dnsQuerySize": 61.0,
+                "dnsRespSize": 52.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 70,
+              "end": 80,
+              "features": {
+                "dnsQueryRate": 1.8,
+                "dnsQuerySize": 61.0,
+                "dnsRespSize": 52.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 80,
+              "end": 90,
+              "features": {
+                "dnsQueryRate": 2.5,
+                "dnsQuerySize": 73.96,
+                "dnsRespSize": 74.96,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 90,
+              "end": 100,
+              "features": {
+                "dnsQueryRate": 1.8,
+                "dnsQuerySize": 61.0,
+                "dnsRespSize": 52.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            }
+          ],
+          "cl[1]": [
+            {
+              "start": 0,
+              "end": 10,
+              "features": {
+                "dnsQueryRate": 4.5,
+                "dnsQuerySize": 122.22222222222223,
+                "dnsRespSize": 142.4318181818182,
+                "tcpUpRate": 62.8,
+                "tcpDownRate": 42.6,
+                "tcpUpToDownRate": 1.4741784037558685,
+                "tcpOutPktRate": 1.0,
+                "tcpInPktRate": 0.6,
+                "tcpOutToInPktRate": 1.6666666666666667,
+                "tcpPktSizeStdDev": 7.622950544244663,
+                "tcpPktSize": 65.875,
+                "tcpPktInterarrival": 1.2841651916503907,
+                "tcpDirectionChange": 10.0,
+                "tcpActiveFlow": 4.0,
+                "tcpNewCnx": 2.0
+              }
+            },
+            {
+              "start": 10,
+              "end": 20,
+              "features": {
+                "dnsQueryRate": 14.7,
+                "dnsQuerySize": 147.93197278911563,
+                "dnsRespSize": 248.1793103448276,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 20,
+              "end": 30,
+              "features": {
+                "dnsQueryRate": 11.2,
+                "dnsQuerySize": 122.875,
+                "dnsRespSize": 224.81739130434784,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 30,
+              "end": 40,
+              "features": {
+                "dnsQueryRate": 1.8,
+                "dnsQuerySize": 77.0,
+                "dnsRespSize": 91.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 40,
+              "end": 50,
+              "features": {
+                "dnsQueryRate": 1.7,
+                "dnsQuerySize": 77.0,
+                "dnsRespSize": 91.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 50,
+              "end": 60,
+              "features": {
+                "dnsQueryRate": 1.8,
+                "dnsQuerySize": 77.0,
+                "dnsRespSize": 91.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 60,
+              "end": 70,
+              "features": {
+                "dnsQueryRate": 1.8,
+                "dnsQuerySize": 77.0,
+                "dnsRespSize": 91.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 70,
+              "end": 80,
+              "features": {
+                "dnsQueryRate": 1.8,
+                "dnsQuerySize": 77.0,
+                "dnsRespSize": 91.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 80,
+              "end": 90,
+              "features": {
+                "dnsQueryRate": 2.5,
+                "dnsQuerySize": 89.96,
+                "dnsRespSize": 113.96,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            },
+            {
+              "start": 90,
+              "end": 100,
+              "features": {
+                "dnsQueryRate": 1.8,
+                "dnsQuerySize": 77.0,
+                "dnsRespSize": 91.0,
+                "tcpUpRate": 0.0,
+                "tcpDownRate": 0.0,
+                "tcpUpToDownRate": 0.0,
+                "tcpOutPktRate": 0.0,
+                "tcpInPktRate": 0.0,
+                "tcpOutToInPktRate": 0.0,
+                "tcpPktSizeStdDev": 0.0,
+                "tcpPktSize": 0.0,
+                "tcpPktInterarrival": 0.0,
+                "tcpDirectionChange": 0.0,
+                "tcpActiveFlow": 0.0,
+                "tcpNewCnx": 0.0
+              }
+            }
+          ]
+        },
+        "trial": 1
+      }
+    ]
+  },
+  "capture_notes": [],
+  "sample_unit": "one cumulative network-vantage measurement per trial",
+  "tcp_size": "captured frame.len (wire frame bytes)",
+  "dns_size": "UDP payload bytes; TCP DNS size is unavailable in this extractor",
+  "limitations": [
+    "Physical packetization, headers, retransmissions and timing differ from SMC abstractions.",
+    "New TCP connections count distinct observed SYN-without-ACK streams.",
+    "Legacy capture filenames provide second-resolution UTC start times, not readiness barriers."
+  ],
+  "source_run": "/Users/dcirimel/pwnd2/maude-hcs-exp/orchestrator-results/experiment-20261110T200744Z",
+  "collected_trials": 1,
+  "analyzed_trials": 1,
+  "source_archives": [
+    {
+      "trial": 1,
+      "archive": "/Users/dcirimel/pwnd2/maude-hcs-exp/orchestrator-results/experiment-20261110T200744Z/trial-001/collection/testbed/src/collection/single_hcs_iodine_100s_20261110_202014.zip",
+      "sha256": "8ea9d9c10ae4b806c4144b58dafe1e51be057b52e6db98818e7331f85da4a7fb",
+      "capture_duration_seconds": 512.643004655838
+    }
+  ],
+  "source_manifest_sha256": "875e9cc20b9035d474711afcebdd2ed47bc5ab23adda8865bd74bb55de4d1f5e",
+  "extractor_sha256": "86fe458de7993694e2ae6a6e69d70953b883d727a7422d6dd7abd78ad4097bf6",
+  "notes": [
+    "One HCS-only trial, no control arm: these are feature measurements, not a confidentiality pass/fail decision.",
+    "The 100-second window begins at capture_metadata.start_epoch and includes startup; with max_start_delay=120 it need not cover the entire IRC conversation.",
+    "Full capture was enabled (tcpdump snaplen=0). All 11 original router PCAPs have zero packet records with captured length smaller than original length.",
+    "The remote collection ignored errors fetching reverse_proxy logs (container absent) and generating MinIO baseline CDFs (no minio_monitor). The independent router-PCAP confidentiality analysis completed successfully.",
+    "The included ZIP preserves all 23 PCAP files plus capture metadata and network map. Original router captures are under archive/; pcaps/ holds editcap-converted files named _trimmed, and gorilla_server/logs/gorilla.pcap is also retained."
+  ],
+  "profile_export_paths": {
+    "testbed/src/static/tc_profiles/single_hcs_iodine_100s_excellent.yaml": "user_models/static/tc_profiles/single_hcs_iodine_100s_excellent.yaml",
+    "testbed/src/static/tc_profiles/single_hcs_iodine_100s_good.yaml": "user_models/static/tc_profiles/single_hcs_iodine_100s_good.yaml",
+    "testbed/src/static/tc_profiles/single_hcs_iodine_100s_none.yaml": "user_models/static/tc_profiles/single_hcs_iodine_100s_none.yaml",
+    "testbed/src/static/irc_input/single_hcs_iodine_100s_irc_casualchat.json": "user_models/static/irc_input/single_hcs_iodine_100s_irc_casualchat.json"
+  },
+  "pcap_export": {
+    "zip": "full_pcaps_20261110T200744Z.zip",
+    "sha256": "0dcf4407aa66e64a1a02012da062de55aa1d763cc5a7771f09473614e608688f",
+    "manifest": "pcap_manifest.json"
+  }
+}

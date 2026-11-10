@@ -1,0 +1,1352 @@
+[
+  {
+    "feat": "dnsQueryRate",
+    "vantage": "ixpN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      8.72
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "dnsQueryRate",
+    "vantage": "srvN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "dnsQueryRate",
+    "vantage": "minN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "dnsQueryRate",
+    "vantage": "masN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "dnsQueryRate",
+    "vantage": "dnsN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      4.36
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "dnsQueryRate",
+    "vantage": "cl[1]",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      4.36
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "dnsQuerySize",
+    "vantage": "ixpN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      110.12844036697248
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "dnsQuerySize",
+    "vantage": "srvN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "dnsQuerySize",
+    "vantage": "minN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "dnsQuerySize",
+    "vantage": "masN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "dnsQuerySize",
+    "vantage": "dnsN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      102.14678899082568
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "dnsQuerySize",
+    "vantage": "cl[1]",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      118.11009174311927
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "dnsRespSize",
+    "vantage": "ixpN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      165.7919540229885
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "dnsRespSize",
+    "vantage": "srvN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "dnsRespSize",
+    "vantage": "minN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "dnsRespSize",
+    "vantage": "masN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "dnsRespSize",
+    "vantage": "dnsN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      146.2919540229885
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "dnsRespSize",
+    "vantage": "cl[1]",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      185.2919540229885
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpUpRate",
+    "vantage": "ixpN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      10.54
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpUpRate",
+    "vantage": "srvN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      4.26
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpUpRate",
+    "vantage": "minN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpUpRate",
+    "vantage": "masN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpUpRate",
+    "vantage": "dnsN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpUpRate",
+    "vantage": "cl[1]",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      6.28
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpDownRate",
+    "vantage": "ixpN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      10.54
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpDownRate",
+    "vantage": "srvN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      6.28
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpDownRate",
+    "vantage": "minN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpDownRate",
+    "vantage": "masN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpDownRate",
+    "vantage": "dnsN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpDownRate",
+    "vantage": "cl[1]",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      4.26
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpUpToDownRate",
+    "vantage": "ixpN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      1.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpUpToDownRate",
+    "vantage": "srvN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.678343949044586
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpUpToDownRate",
+    "vantage": "minN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpUpToDownRate",
+    "vantage": "masN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpUpToDownRate",
+    "vantage": "dnsN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpUpToDownRate",
+    "vantage": "cl[1]",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      1.4741784037558685
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpOutPktRate",
+    "vantage": "ixpN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.16
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpOutPktRate",
+    "vantage": "srvN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.06
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpOutPktRate",
+    "vantage": "minN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpOutPktRate",
+    "vantage": "masN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpOutPktRate",
+    "vantage": "dnsN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpOutPktRate",
+    "vantage": "cl[1]",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.1
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpInPktRate",
+    "vantage": "ixpN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.16
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpInPktRate",
+    "vantage": "srvN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.1
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpInPktRate",
+    "vantage": "minN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpInPktRate",
+    "vantage": "masN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpInPktRate",
+    "vantage": "dnsN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpInPktRate",
+    "vantage": "cl[1]",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.06
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpOutToInPktRate",
+    "vantage": "ixpN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      1.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpOutToInPktRate",
+    "vantage": "srvN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.6
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpOutToInPktRate",
+    "vantage": "minN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpOutToInPktRate",
+    "vantage": "masN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpOutToInPktRate",
+    "vantage": "dnsN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpOutToInPktRate",
+    "vantage": "cl[1]",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      1.6666666666666667
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpPktSizeStdDev",
+    "vantage": "ixpN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      7.622950544244663
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpPktSizeStdDev",
+    "vantage": "srvN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      7.622950544244663
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpPktSizeStdDev",
+    "vantage": "minN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpPktSizeStdDev",
+    "vantage": "masN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpPktSizeStdDev",
+    "vantage": "dnsN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpPktSizeStdDev",
+    "vantage": "cl[1]",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      7.622950544244663
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpPktSize",
+    "vantage": "ixpN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      65.875
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpPktSize",
+    "vantage": "srvN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      65.875
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpPktSize",
+    "vantage": "minN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpPktSize",
+    "vantage": "masN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpPktSize",
+    "vantage": "dnsN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpPktSize",
+    "vantage": "cl[1]",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      65.875
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpPktInterarrival",
+    "vantage": "ixpN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.43073733647664386
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpPktInterarrival",
+    "vantage": "srvN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.7178899976942275
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpPktInterarrival",
+    "vantage": "minN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpPktInterarrival",
+    "vantage": "masN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpPktInterarrival",
+    "vantage": "dnsN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpPktInterarrival",
+    "vantage": "cl[1]",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      1.2841651916503907
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpDirectionChange",
+    "vantage": "ixpN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpDirectionChange",
+    "vantage": "srvN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      8.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpDirectionChange",
+    "vantage": "minN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpDirectionChange",
+    "vantage": "masN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpDirectionChange",
+    "vantage": "dnsN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpDirectionChange",
+    "vantage": "cl[1]",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      10.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpActiveFlow",
+    "vantage": "ixpN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      4.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpActiveFlow",
+    "vantage": "srvN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      4.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpActiveFlow",
+    "vantage": "minN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpActiveFlow",
+    "vantage": "masN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpActiveFlow",
+    "vantage": "dnsN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpActiveFlow",
+    "vantage": "cl[1]",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      4.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpNewCnx",
+    "vantage": "ixpN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      2.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpNewCnx",
+    "vantage": "srvN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      2.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpNewCnx",
+    "vantage": "minN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpNewCnx",
+    "vantage": "masN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpNewCnx",
+    "vantage": "dnsN",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      0.0
+    ],
+    "control_samples": []
+  },
+  {
+    "feat": "tcpNewCnx",
+    "vantage": "cl[1]",
+    "window_size": 100,
+    "status": "CaseStatus.PENDING",
+    "ks_distance": null,
+    "ks_location": null,
+    "p_value": null,
+    "passed": null,
+    "traceback": null,
+    "test_samples": [
+      2.0
+    ],
+    "control_samples": []
+  }
+]

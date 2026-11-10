@@ -1,0 +1,166 @@
+{
+  "zip": "full_pcaps_20261110T200744Z.zip",
+  "sha256": "0dcf4407aa66e64a1a02012da062de55aa1d763cc5a7771f09473614e608688f",
+  "source_archive": "/Users/dcirimel/pwnd2/maude-hcs-exp/orchestrator-results/experiment-20261110T200744Z/trial-001/collection/testbed/src/collection/single_hcs_iodine_100s_20261110_202014.zip",
+  "source_archive_sha256": "8ea9d9c10ae4b806c4144b58dafe1e51be057b52e6db98818e7331f85da4a7fb",
+  "members": [
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/archive/20261110_201105_ixp-router_eth0.pcap",
+      "bytes": 800145,
+      "sha256": "f32d6b9dacff9a16f06d60729461e5d890a127562a134f81f1519836eb0b4964",
+      "packets": 5200,
+      "truncated_packets": 0,
+      "pcap_header_snaplen": 262144
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/archive/20261110_201105_router_client_net_iodine_eth0.pcap",
+      "bytes": 435872,
+      "sha256": "146be0d88901f73c185519fce5c6b4711041bc7fa2dda1048fc674cfc5d4daff",
+      "packets": 2632,
+      "truncated_packets": 0,
+      "pcap_header_snaplen": 262144
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/archive/20261110_201105_router_client_net_iodine_eth1.pcap",
+      "bytes": 435315,
+      "sha256": "da09d2a4e834b0d058c64ab5ea68d9b7cf96b33ee94e7e8fa0bc13eb752c6285",
+      "packets": 2604,
+      "truncated_packets": 0,
+      "pcap_header_snaplen": 262144
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/archive/20261110_201105_router_dns_net_eth0.pcap",
+      "bytes": 788553,
+      "sha256": "5bc78f0c420eabb901c4b8594b0c044684ed7208a8cc88f2c2550646e7d15659",
+      "packets": 5068,
+      "truncated_packets": 0,
+      "pcap_header_snaplen": 262144
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/archive/20261110_201105_router_dns_net_eth1.pcap",
+      "bytes": 791613,
+      "sha256": "f824f08de0bd489fd8dd8da91dba664ffc068513c19106893d9a250cae0a97ec",
+      "packets": 5094,
+      "truncated_packets": 0,
+      "pcap_header_snaplen": 262144
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/archive/20261110_201105_router_mastodon_net_eth0.pcap",
+      "bytes": 4840,
+      "sha256": "4944409eab21c40dc1f939f8fd75b5bddb7ee3b33fc2921fa26d923e77b06525",
+      "packets": 65,
+      "truncated_packets": 0,
+      "pcap_header_snaplen": 262144
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/archive/20261110_201105_router_mastodon_net_eth1.pcap",
+      "bytes": 14157,
+      "sha256": "8e892c97b0a7e9a8511fd23923f00bc269f714b3310fa377fe90f4eabb9649f7",
+      "packets": 122,
+      "truncated_packets": 0,
+      "pcap_header_snaplen": 262144
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/archive/20261110_201105_router_minio_net_eth0.pcap",
+      "bytes": 196,
+      "sha256": "13624a43aee35886aadded274d8f8483ba2493ce898fe60a56e72803543d3a3a",
+      "packets": 2,
+      "truncated_packets": 0,
+      "pcap_header_snaplen": 262144
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/archive/20261110_201105_router_minio_net_eth1.pcap",
+      "bytes": 4840,
+      "sha256": "e76aebed5eb05d5ec01cafae9090892fd96a4ff8d320ba18d82da20f4b66ef29",
+      "packets": 65,
+      "truncated_packets": 0,
+      "pcap_header_snaplen": 262144
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/archive/20261110_201105_router_server_net_eth0.pcap",
+      "bytes": 365969,
+      "sha256": "9d2eeff92540f40fb2cc00c8248bcc76d0e38a3ba53a35fb3b214d01525429b0",
+      "packets": 2606,
+      "truncated_packets": 0,
+      "pcap_header_snaplen": 262144
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/archive/20261110_201105_router_server_net_eth1.pcap",
+      "bytes": 363026,
+      "sha256": "5bc5f633195b03a7c467b1cf454a239ad8058e1804fe53eb13b3a7d7c883f671",
+      "packets": 2578,
+      "truncated_packets": 0,
+      "pcap_header_snaplen": 262144
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/capture_metadata.json",
+      "bytes": 1396,
+      "sha256": "952c1885ed743c0ccc539d5aec13cb9620d070bf9335d488552d32d6a5331657"
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/gorilla_server/logs/gorilla.pcap",
+      "bytes": 28672,
+      "sha256": "f113339ae5d2dcebc994c461df3429e37a099b45fde512580b7270fda8519b8e"
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/network_map.json",
+      "bytes": 1988,
+      "sha256": "953ef648611c0ad5b055919e156d2558659152d2b4294b1fc0a204772962cb7e"
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/pcaps/20261110_201105_ixp-router_eth0_trimmed.pcap",
+      "bytes": 892104,
+      "sha256": "ebd20f1c46ba03bbfb2e4d38515e7fdd8d4adfae595fc45e2904b81ddec50895"
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/pcaps/20261110_201105_router_client_net_iodine_eth0_trimmed.pcap",
+      "bytes": 483048,
+      "sha256": "3119b37c27e7303f16022d592c98affb56e5da6ca4ab7796beba0b0393d9d6f5"
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/pcaps/20261110_201105_router_client_net_iodine_eth1_trimmed.pcap",
+      "bytes": 482004,
+      "sha256": "93ec5d7552a119dc9a4810322e82d92cfb4a3f2b7a2e837ad0ffdb54f0b7502a"
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/pcaps/20261110_201105_router_dns_net_eth0_trimmed.pcap",
+      "bytes": 878104,
+      "sha256": "a094ce6d9fc09e6db32f302e6ea3bc57caf5fdd59da6e67b3a18fc34a4fae1b6"
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/pcaps/20261110_201105_router_dns_net_eth1_trimmed.pcap",
+      "bytes": 881648,
+      "sha256": "52dfe20d30bc77a5488182a4f514659879de3ceeb9b84eb293b47b78b3793ff7"
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/pcaps/20261110_201105_router_mastodon_net_eth0_trimmed.pcap",
+      "bytes": 6128,
+      "sha256": "3462a4fa17b29ea2ec991cabecc99b9bd0b2fa30463323bf3b43d213101b503c"
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/pcaps/20261110_201105_router_mastodon_net_eth1_trimmed.pcap",
+      "bytes": 16472,
+      "sha256": "60f128d4dea3cc4e356792d4ea5721a60a51b94d4208fd72b650cfb70452b7be"
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/pcaps/20261110_201105_router_minio_net_eth0_trimmed.pcap",
+      "bytes": 332,
+      "sha256": "3d30d6c139ff4db1229469ae361cb63bce9324285ac5a577c0a45778461dec7b"
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/pcaps/20261110_201105_router_minio_net_eth1_trimmed.pcap",
+      "bytes": 6128,
+      "sha256": "dadb09a1ce05ec65e9edc865b456e71976a4488138a14acc0161352bb08b4bb3"
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/pcaps/20261110_201105_router_server_net_eth0_trimmed.pcap",
+      "bytes": 411512,
+      "sha256": "f504185f00858458d77f93dabace946db5874427608c000b73f0e84a977e153b"
+    },
+    {
+      "path": "single_hcs_iodine_100s_20261110_202014/pcaps/20261110_201105_router_server_net_eth1_trimmed.pcap",
+      "bytes": 408048,
+      "sha256": "ee93dd39034596541e2537cac99a36317c750bec7a8ed0e28457199e89817c9d"
+    }
+  ]
+}

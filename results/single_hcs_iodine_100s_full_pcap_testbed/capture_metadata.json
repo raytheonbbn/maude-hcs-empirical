@@ -1,0 +1,64 @@
+{
+  "start_epoch": 1794341466.1877947,
+  "clock": "UTC epoch after capture launch",
+  "captures": [
+    {
+      "network": "client_net_iodine",
+      "container": "router_client_net_iodine",
+      "interface": "eth0"
+    },
+    {
+      "network": "server_net",
+      "container": "router_server_net",
+      "interface": "eth1"
+    },
+    {
+      "network": "minio_net",
+      "container": "router_minio_net",
+      "interface": "eth0"
+    },
+    {
+      "network": "mastodon_net",
+      "container": "router_mastodon_net",
+      "interface": "eth1"
+    },
+    {
+      "network": "dns_net",
+      "container": "router_dns_net",
+      "interface": "eth0"
+    },
+    {
+      "network": "router_net",
+      "container": "ixp-router",
+      "interface": "eth0"
+    },
+    {
+      "network": "router_net",
+      "container": "router_client_net_iodine",
+      "interface": "eth1"
+    },
+    {
+      "network": "router_net",
+      "container": "router_server_net",
+      "interface": "eth0"
+    },
+    {
+      "network": "router_net",
+      "container": "router_minio_net",
+      "interface": "eth1"
+    },
+    {
+      "network": "router_net",
+      "container": "router_mastodon_net",
+      "interface": "eth0"
+    },
+    {
+      "network": "router_net",
+      "container": "router_dns_net",
+      "interface": "eth1"
+    }
+  ],
+  "full_pcap": true,
+  "snaplen": 0,
+  "stop_epoch": 1794341978.8307993
+}
