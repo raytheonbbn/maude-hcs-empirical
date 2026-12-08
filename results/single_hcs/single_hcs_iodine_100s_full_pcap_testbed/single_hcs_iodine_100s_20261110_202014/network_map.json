@@ -1,0 +1,64 @@
+{
+    "client_net_iodine": {
+        "network": "10.1.0.0/24",
+        "container_info": {
+            "router_client_net_iodine": "10.1.0.2",
+            "dns_client_net_iodine": "10.1.0.3",
+            "alice_node_type_iodine_1": "10.1.0.4",
+            "irc_node_type_iodine_1": "10.1.0.5",
+            "alice_node_type_iodine_2": "10.1.0.6",
+            "irc_node_type_iodine_2": "10.1.0.7"
+        }
+    },
+    "server_net": {
+        "network": "10.2.0.0/24",
+        "container_info": {
+            "router_server_net": "10.2.0.2",
+            "irc_server": "10.2.0.3",
+            "ftp_server": "10.2.0.4",
+            "tls_server": "10.2.0.5",
+            "gorilla_server": "10.2.0.6"
+        }
+    },
+    "minio_net": {
+        "network": "10.5.5.0/24",
+        "container_info": {
+            "router_minio_net": "10.5.5.2",
+            "reverse_proxy": "10.5.5.3",
+            "minio_server": "10.5.5.4"
+        }
+    },
+    "mastodon_net": {
+        "network": "10.3.3.0/24",
+        "container_info": {
+            "router_mastodon_net": "10.3.3.2",
+            "mastodon_proxy": "10.3.3.3",
+            "mastodon_redis": "10.3.3.4",
+            "mastodon_web": "10.3.3.5",
+            "mastodon_streaming": "10.3.3.6",
+            "mastodon_sidekiq": "10.3.3.7",
+            "mastodon_db": "10.3.3.8"
+        }
+    },
+    "dns_net": {
+        "network": "10.4.4.0/24",
+        "container_info": {
+            "router_dns_net": "10.4.4.2",
+            "public_dns": "10.4.4.3",
+            "auth_dns": "10.4.4.4",
+            "tld_dns": "10.4.4.5",
+            "root_dns": "10.4.4.6"
+        }
+    },
+    "router_net": {
+        "network": "203.0.2.0/24",
+        "container_info": {
+            "router_ixp": "203.0.2.2",
+            "router_client_net_iodine": "203.0.2.3",
+            "router_server_net": "203.0.2.4",
+            "router_minio_net": "203.0.2.5",
+            "router_mastodon_net": "203.0.2.6",
+            "router_dns_net": "203.0.2.7"
+        }
+    }
+}
